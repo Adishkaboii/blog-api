@@ -4,3 +4,5 @@ djangorestframework-simplejwt==5.5.1
 python-decouple==3.8
 django-unfold==0.110.1
 django-summernote==0.8.20.0
+redis
+celery[redis]
